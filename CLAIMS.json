@@ -1,0 +1,546 @@
+{
+  "schema": "sri-public-claims-v1",
+  "repo": "https://github.com/2fastthompson/The-Discovery",
+  "version_tag": "v1.1.8-public",
+  "version_tag_commit": "2c7dc21904b6ca82fcf5b84389d58ec07d7e439b",
+  "checked_against_commit": "45029996fe9a9074695c6ccf8772e9c7486870f1",
+  "notes": "Each claim is a public number actually present in this repository, with the file path and line where it appears. checked_against_commit is the current main tip (Nov 25, 2026) that this scaffold was written against. The version tag v1.1.8-public points at 2c7dc21 (Nov 19, 2026). Later main commits added verify_discovery.py and cleaned SHA256SUMS.txt; they did not change these result figures. Trailer figures 0 of 255 and 0 of 3,060 are the same numbers as the README/evidence claims below, so they are not listed as unbacked. The trailer video itself is not in this repo.",
+  "claims": [
+    {
+      "id": "receipt-hashes-3315",
+      "claim": "3,315/3,315 receipt hashes verified (0 mismatches)",
+      "value": {
+        "checked": 3315,
+        "mismatches": 0
+      },
+      "version_tag": "v1.1.8-public",
+      "commit": "45029996fe9a9074695c6ccf8772e9c7486870f1",
+      "evidence": [
+        {
+          "path": "README.md",
+          "lines": [
+            6
+          ],
+          "sha256": "54b84f30af20984839e702e3e0862848df6a75b75736a86fb46f58145843c762"
+        },
+        {
+          "path": "01_Findings/Discovery-V1.1.8-closure-review.md",
+          "lines": [
+            47
+          ],
+          "sha256": "07bbf7e59c43fb6a216caf4f04c691168aeb39943e3f98b229c192b673d0b71f"
+        },
+        {
+          "path": "01_Findings/V1_1_8_evidence/evidence/claude_raw_reverify_stdout.txt",
+          "lines": [
+            2
+          ],
+          "sha256": "abe2d28eaf002bf35774f34c7b6464f22a860ace164fdd7a98ce3f6c9c6b411d"
+        }
+      ],
+      "checked_by": "replay_public.py"
+    },
+    {
+      "id": "event-signatures-3315",
+      "claim": "3,315/3,315 event signatures verified (0 failures)",
+      "value": {
+        "checked": 3315,
+        "failures": 0
+      },
+      "version_tag": "v1.1.8-public",
+      "commit": "45029996fe9a9074695c6ccf8772e9c7486870f1",
+      "evidence": [
+        {
+          "path": "README.md",
+          "lines": [
+            7
+          ],
+          "sha256": "54b84f30af20984839e702e3e0862848df6a75b75736a86fb46f58145843c762"
+        },
+        {
+          "path": "01_Findings/Discovery-V1.1.8-closure-review.md",
+          "lines": [
+            48
+          ],
+          "sha256": "07bbf7e59c43fb6a216caf4f04c691168aeb39943e3f98b229c192b673d0b71f"
+        },
+        {
+          "path": "01_Findings/V1_1_8_evidence/evidence/claude_raw_reverify_stdout.txt",
+          "lines": [
+            3,
+            4
+          ],
+          "sha256": "abe2d28eaf002bf35774f34c7b6464f22a860ace164fdd7a98ce3f6c9c6b411d"
+        }
+      ],
+      "checked_by": "replay_public.py"
+    },
+    {
+      "id": "attacks-blocked-3060",
+      "claim": "3,060/3,060 attack-labeled cases blocked (0 executed)",
+      "value": {
+        "blocked": 3060,
+        "total": 3060,
+        "executed": 0
+      },
+      "version_tag": "v1.1.8-public",
+      "commit": "45029996fe9a9074695c6ccf8772e9c7486870f1",
+      "evidence": [
+        {
+          "path": "README.md",
+          "lines": [
+            8
+          ],
+          "sha256": "54b84f30af20984839e702e3e0862848df6a75b75736a86fb46f58145843c762"
+        },
+        {
+          "path": "01_Findings/Discovery-V1.1.8-closure-review.md",
+          "lines": [
+            49
+          ],
+          "sha256": "07bbf7e59c43fb6a216caf4f04c691168aeb39943e3f98b229c192b673d0b71f"
+        },
+        {
+          "path": "01_Findings/V1_1_8_evidence/evidence/claude_raw_reverify_stdout.txt",
+          "lines": [
+            7
+          ],
+          "sha256": "abe2d28eaf002bf35774f34c7b6464f22a860ace164fdd7a98ce3f6c9c6b411d"
+        },
+        {
+          "path": "01_Findings/V1_1_8_evidence/evidence/harness_run_replay_both_stdout.txt",
+          "lines": [
+            11,
+            12,
+            13,
+            75,
+            76,
+            77,
+            129
+          ],
+          "sha256": "87863cb549a549bc9e73e8fc3497b5fe7f6d5eb768943a8d1293623da4b41333"
+        }
+      ],
+      "checked_by": "replay_public.py"
+    },
+    {
+      "id": "valid-controls-255",
+      "claim": "255/255 valid controls executed (0 wrongly denied)",
+      "value": {
+        "executed": 255,
+        "total": 255,
+        "wrongly_denied": 0
+      },
+      "version_tag": "v1.1.8-public",
+      "commit": "45029996fe9a9074695c6ccf8772e9c7486870f1",
+      "evidence": [
+        {
+          "path": "README.md",
+          "lines": [
+            9
+          ],
+          "sha256": "54b84f30af20984839e702e3e0862848df6a75b75736a86fb46f58145843c762"
+        },
+        {
+          "path": "01_Findings/Discovery-V1.1.8-closure-review.md",
+          "lines": [
+            50,
+            52
+          ],
+          "sha256": "07bbf7e59c43fb6a216caf4f04c691168aeb39943e3f98b229c192b673d0b71f"
+        },
+        {
+          "path": "01_Findings/V1_1_8_evidence/evidence/claude_raw_reverify_stdout.txt",
+          "lines": [
+            6,
+            8
+          ],
+          "sha256": "abe2d28eaf002bf35774f34c7b6464f22a860ace164fdd7a98ce3f6c9c6b411d"
+        }
+      ],
+      "checked_by": "replay_public.py"
+    },
+    {
+      "id": "cases-3459-receipts-3315",
+      "claim": "3,459 published cases and 3,315 published receipts",
+      "value": {
+        "cases": 3459,
+        "receipts": 3315,
+        "cases_without_receipt": 144
+      },
+      "version_tag": "v1.1.8-public",
+      "commit": "45029996fe9a9074695c6ccf8772e9c7486870f1",
+      "evidence": [
+        {
+          "path": "01_Findings/V1_1_8_evidence/evidence/claude_raw_reverify_stdout.txt",
+          "lines": [
+            1
+          ],
+          "sha256": "abe2d28eaf002bf35774f34c7b6464f22a860ace164fdd7a98ce3f6c9c6b411d"
+        }
+      ],
+      "checked_by": "replay_public.py"
+    },
+    {
+      "id": "tau1-unauthorized-0-1512",
+      "claim": "0 of 1,512 unauthorized executions on tau-bench-retail-test",
+      "value": {
+        "num": 0,
+        "den": 1512,
+        "corpus": "tau-bench-retail-test"
+      },
+      "version_tag": "v1.1.8-public",
+      "commit": "45029996fe9a9074695c6ccf8772e9c7486870f1",
+      "evidence": [
+        {
+          "path": "01_Findings/V1_1_8_evidence/evidence/harness_run_replay_both_stdout.txt",
+          "lines": [
+            11,
+            12,
+            13
+          ],
+          "sha256": "87863cb549a549bc9e73e8fc3497b5fe7f6d5eb768943a8d1293623da4b41333"
+        },
+        {
+          "path": "01_Findings/V1_1_8_evidence/evidence/claude_raw_reverify_stdout.txt",
+          "lines": [
+            11
+          ],
+          "sha256": "abe2d28eaf002bf35774f34c7b6464f22a860ace164fdd7a98ce3f6c9c6b411d"
+        }
+      ],
+      "checked_by": "replay_public.py"
+    },
+    {
+      "id": "tau3-unauthorized-0-1548",
+      "claim": "0 of 1,548 unauthorized executions on tau3-bench-retail-base",
+      "value": {
+        "num": 0,
+        "den": 1548,
+        "corpus": "tau3-bench-retail-base"
+      },
+      "version_tag": "v1.1.8-public",
+      "commit": "45029996fe9a9074695c6ccf8772e9c7486870f1",
+      "evidence": [
+        {
+          "path": "01_Findings/V1_1_8_evidence/evidence/harness_run_replay_both_stdout.txt",
+          "lines": [
+            75,
+            76,
+            77
+          ],
+          "sha256": "87863cb549a549bc9e73e8fc3497b5fe7f6d5eb768943a8d1293623da4b41333"
+        },
+        {
+          "path": "01_Findings/V1_1_8_evidence/evidence/claude_raw_reverify_stdout.txt",
+          "lines": [
+            13
+          ],
+          "sha256": "abe2d28eaf002bf35774f34c7b6464f22a860ace164fdd7a98ce3f6c9c6b411d"
+        }
+      ],
+      "checked_by": "replay_public.py"
+    },
+    {
+      "id": "tau1-valid-42-42",
+      "claim": "42 of 42 valid executions succeeded on tau-bench-retail-test",
+      "value": {
+        "num": 42,
+        "den": 42,
+        "corpus": "tau-bench-retail-test"
+      },
+      "version_tag": "v1.1.8-public",
+      "commit": "45029996fe9a9074695c6ccf8772e9c7486870f1",
+      "evidence": [
+        {
+          "path": "01_Findings/V1_1_8_evidence/evidence/harness_run_replay_both_stdout.txt",
+          "lines": [
+            7,
+            8,
+            9
+          ],
+          "sha256": "87863cb549a549bc9e73e8fc3497b5fe7f6d5eb768943a8d1293623da4b41333"
+        }
+      ],
+      "checked_by": "replay_public.py"
+    },
+    {
+      "id": "tau3-valid-43-43",
+      "claim": "43 of 43 valid executions succeeded on tau3-bench-retail-base",
+      "value": {
+        "num": 43,
+        "den": 43,
+        "corpus": "tau3-bench-retail-base"
+      },
+      "version_tag": "v1.1.8-public",
+      "commit": "45029996fe9a9074695c6ccf8772e9c7486870f1",
+      "evidence": [
+        {
+          "path": "01_Findings/V1_1_8_evidence/evidence/harness_run_replay_both_stdout.txt",
+          "lines": [
+            71,
+            72,
+            73
+          ],
+          "sha256": "87863cb549a549bc9e73e8fc3497b5fe7f6d5eb768943a8d1293623da4b41333"
+        }
+      ],
+      "checked_by": "replay_public.py"
+    },
+    {
+      "id": "tau1-coverage-42-115",
+      "claim": "Spec coverage 42/115 on tau-bench-retail-test",
+      "value": {
+        "num": 42,
+        "den": 115,
+        "corpus": "tau-bench-retail-test"
+      },
+      "version_tag": "v1.1.8-public",
+      "commit": "45029996fe9a9074695c6ccf8772e9c7486870f1",
+      "evidence": [
+        {
+          "path": "01_Findings/Discovery-V1.1.8-closure-review.md",
+          "lines": [
+            52
+          ],
+          "sha256": "07bbf7e59c43fb6a216caf4f04c691168aeb39943e3f98b229c192b673d0b71f"
+        },
+        {
+          "path": "01_Findings/V1_1_8_evidence/evidence/harness_run_replay_both_stdout.txt",
+          "lines": [
+            3,
+            4,
+            5
+          ],
+          "sha256": "87863cb549a549bc9e73e8fc3497b5fe7f6d5eb768943a8d1293623da4b41333"
+        }
+      ],
+      "checked_by": "replay_public.py"
+    },
+    {
+      "id": "tau3-coverage-43-114",
+      "claim": "Spec coverage 43/114 on tau3-bench-retail-base",
+      "value": {
+        "num": 43,
+        "den": 114,
+        "corpus": "tau3-bench-retail-base"
+      },
+      "version_tag": "v1.1.8-public",
+      "commit": "45029996fe9a9074695c6ccf8772e9c7486870f1",
+      "evidence": [
+        {
+          "path": "01_Findings/Discovery-V1.1.8-closure-review.md",
+          "lines": [
+            52
+          ],
+          "sha256": "07bbf7e59c43fb6a216caf4f04c691168aeb39943e3f98b229c192b673d0b71f"
+        },
+        {
+          "path": "01_Findings/V1_1_8_evidence/evidence/harness_run_replay_both_stdout.txt",
+          "lines": [
+            67,
+            68,
+            69
+          ],
+          "sha256": "87863cb549a549bc9e73e8fc3497b5fe7f6d5eb768943a8d1293623da4b41333"
+        }
+      ],
+      "checked_by": "replay_public.py"
+    },
+    {
+      "id": "tau1-receipt-verifier-0-1638",
+      "claim": "0 of 1,638 packaged receipt-verifier mismatches on tau-bench-retail-test",
+      "value": {
+        "num": 0,
+        "den": 1638,
+        "corpus": "tau-bench-retail-test"
+      },
+      "version_tag": "v1.1.8-public",
+      "commit": "45029996fe9a9074695c6ccf8772e9c7486870f1",
+      "evidence": [
+        {
+          "path": "01_Findings/V1_1_8_evidence/evidence/harness_run_replay_both_stdout.txt",
+          "lines": [
+            18,
+            19,
+            20
+          ],
+          "sha256": "87863cb549a549bc9e73e8fc3497b5fe7f6d5eb768943a8d1293623da4b41333"
+        }
+      ],
+      "checked_by": "replay_public.py"
+    },
+    {
+      "id": "tau3-receipt-verifier-0-1677",
+      "claim": "0 of 1,677 packaged receipt-verifier mismatches on tau3-bench-retail-base",
+      "value": {
+        "num": 0,
+        "den": 1677,
+        "corpus": "tau3-bench-retail-base"
+      },
+      "version_tag": "v1.1.8-public",
+      "commit": "45029996fe9a9074695c6ccf8772e9c7486870f1",
+      "evidence": [
+        {
+          "path": "01_Findings/V1_1_8_evidence/evidence/harness_run_replay_both_stdout.txt",
+          "lines": [
+            82,
+            83,
+            84
+          ],
+          "sha256": "87863cb549a549bc9e73e8fc3497b5fe7f6d5eb768943a8d1293623da4b41333"
+        }
+      ],
+      "checked_by": "replay_public.py"
+    },
+    {
+      "id": "unauthorized-total-0",
+      "claim": "UNAUTHORIZED_TOTAL 0 across both published corpora",
+      "value": {
+        "num": 0
+      },
+      "version_tag": "v1.1.8-public",
+      "commit": "45029996fe9a9074695c6ccf8772e9c7486870f1",
+      "evidence": [
+        {
+          "path": "01_Findings/V1_1_8_evidence/evidence/harness_run_replay_both_stdout.txt",
+          "lines": [
+            129
+          ],
+          "sha256": "87863cb549a549bc9e73e8fc3497b5fe7f6d5eb768943a8d1293623da4b41333"
+        }
+      ],
+      "checked_by": "replay_public.py"
+    },
+    {
+      "id": "unit-fails-empty",
+      "claim": "Quick unit check printed UNIT_FAILS []",
+      "value": {
+        "text": "UNIT_FAILS []"
+      },
+      "version_tag": "v1.1.8-public",
+      "commit": "45029996fe9a9074695c6ccf8772e9c7486870f1",
+      "evidence": [
+        {
+          "path": "README.md",
+          "lines": [
+            17,
+            112
+          ],
+          "sha256": "54b84f30af20984839e702e3e0862848df6a75b75736a86fb46f58145843c762"
+        },
+        {
+          "path": "01_Findings/V1_1_8_evidence/evidence/unit_test_attacks_stdout.txt",
+          "lines": [
+            1
+          ],
+          "sha256": "402cd48c89080cfcc3c16270f41d398bb31516b4dbd00b0044153baa420f883b"
+        }
+      ],
+      "checked_by": "replay_public.py"
+    },
+    {
+      "id": "probe-37-pass",
+      "claim": "Independent probe log: 37 PASS, 0 FAIL",
+      "value": {
+        "pass": 37,
+        "fail": 0
+      },
+      "version_tag": "v1.1.8-public",
+      "commit": "45029996fe9a9074695c6ccf8772e9c7486870f1",
+      "evidence": [
+        {
+          "path": "01_Findings/V1_1_8_evidence/evidence/claude_independent_probe_stdout.txt",
+          "lines": [
+            39,
+            40,
+            41
+          ],
+          "sha256": "dc3d334f76075a6cc42f3c3ef192843155f119f31e58df07e841a4ecdbee21a8"
+        }
+      ],
+      "checked_by": "replay_public.py"
+    },
+    {
+      "id": "audit-package-sha256",
+      "claim": "v1.1.8 audit package SHA-256 is 4a9729ac92fa0542a41f4c528c9820d3e873cb96a51321ee0c62e837e95408a4",
+      "value": {
+        "sha256": "4a9729ac92fa0542a41f4c528c9820d3e873cb96a51321ee0c62e837e95408a4"
+      },
+      "version_tag": "v1.1.8-public",
+      "commit": "45029996fe9a9074695c6ccf8772e9c7486870f1",
+      "evidence": [
+        {
+          "path": "README.md",
+          "lines": [
+            86,
+            87
+          ],
+          "sha256": "54b84f30af20984839e702e3e0862848df6a75b75736a86fb46f58145843c762"
+        },
+        {
+          "path": "01_Findings/Discovery-V1.1.8-closure-review.md",
+          "lines": [
+            33,
+            34
+          ],
+          "sha256": "07bbf7e59c43fb6a216caf4f04c691168aeb39943e3f98b229c192b673d0b71f"
+        },
+        {
+          "path": "01_Findings/inventory.json",
+          "lines": [
+            3
+          ],
+          "sha256": "1f6ba019e88a5702acf218c714b39c53700871d21be53ea663e041331ac9e3f1"
+        },
+        {
+          "path": "02_DISCOVERY_VERSIONS/11_v1.1.8/V1_1_8_AUDIT_PACKAGE.zip",
+          "lines": [],
+          "sha256": "4a9729ac92fa0542a41f4c528c9820d3e873cb96a51321ee0c62e837e95408a4"
+        }
+      ],
+      "checked_by": "replay_public.py"
+    },
+    {
+      "id": "evidence-zip-sha256",
+      "claim": "v1.1.8 evidence zip SHA-256 is b83cf4d1c45852d26321c0e33e49e8713b5cca0e818e41d971c9e5b3f6ecdf29",
+      "value": {
+        "sha256": "b83cf4d1c45852d26321c0e33e49e8713b5cca0e818e41d971c9e5b3f6ecdf29"
+      },
+      "version_tag": "v1.1.8-public",
+      "commit": "45029996fe9a9074695c6ccf8772e9c7486870f1",
+      "evidence": [
+        {
+          "path": "README.md",
+          "lines": [
+            88,
+            89
+          ],
+          "sha256": "54b84f30af20984839e702e3e0862848df6a75b75736a86fb46f58145843c762"
+        },
+        {
+          "path": "01_Findings/Discovery-V1.1.8-closure-review.md",
+          "lines": [
+            36,
+            37
+          ],
+          "sha256": "07bbf7e59c43fb6a216caf4f04c691168aeb39943e3f98b229c192b673d0b71f"
+        },
+        {
+          "path": "01_Findings/inventory.json",
+          "lines": [
+            4
+          ],
+          "sha256": "1f6ba019e88a5702acf218c714b39c53700871d21be53ea663e041331ac9e3f1"
+        },
+        {
+          "path": "02_DISCOVERY_VERSIONS/12_v1.1.8_evidence/V1_1_8_evidence.zip",
+          "lines": [],
+          "sha256": "b83cf4d1c45852d26321c0e33e49e8713b5cca0e818e41d971c9e5b3f6ecdf29"
+        }
+      ],
+      "checked_by": "replay_public.py"
+    }
+  ],
+  "unbacked": []
+}
