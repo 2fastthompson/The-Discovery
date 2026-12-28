@@ -1,0 +1,70 @@
+name: verify
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run verify_discovery.py
+        run: python verify_discovery.py
+
+      - name: Check every listed file against SHA256SUMS.txt
+        run: |
+          set -o pipefail
+          sha256sum -c SHA256SUMS.txt | tee sums_output.txt
+          listed=$(grep -c -v -e '^[[:space:]]*$' -e '^[[:space:]]*#' SHA256SUMS.txt)
+          ok=$(grep -c ': OK$' sums_output.txt || true)
+          echo "Listed in SHA256SUMS.txt: $listed; matched: $ok"
+          if [ "$ok" -ne "$listed" ]; then
+            echo "FAIL: matched count does not equal listed count"
+            exit 1
+          fi
+
+      - name: Check for tracked files missing from SHA256SUMS.txt
+        run: |
+          python3 - <<'PY'
+          import subprocess, sys
+          listed = set()
+          for line in open("SHA256SUMS.txt", encoding="utf-8"):
+              line = line.rstrip("\n")
+              if not line.strip() or line.lstrip().startswith("#"):
+                  continue
+              parts = line.split(None, 1)
+              if len(parts) < 2:
+                  continue
+              rel = parts[1].strip()
+              if rel.startswith("*"):
+                  rel = rel[1:]
+              listed.add(rel)
+          tracked = set(subprocess.check_output(["git", "ls-files", "-z"]).decode("utf-8").split("\0")) - {""}
+          # SHA256SUMS.txt cannot list itself. The workflow file is the only other allowed unlisted file.
+          allowed_unlisted = {"SHA256SUMS.txt", ".github/workflows/verify.yml"}
+          missing = sorted(listed - tracked)
+          unlisted = sorted(tracked - listed - allowed_unlisted)
+          print(f"Tracked files: {len(tracked)}; listed in SHA256SUMS.txt: {len(listed)}")
+          for rel in sorted(tracked - listed):
+              print(f"  not listed: {rel}")
+          if missing or unlisted:
+              for rel in missing:
+                  print(f"  MISSING listed file: {rel}")
+              for rel in unlisted:
+                  print(f"  UNLISTED tracked file: {rel}")
+              print("FAIL: tracked files and SHA256SUMS.txt do not agree")
+              sys.exit(1)
+          print("OK: every tracked file is listed, apart from SHA256SUMS.txt and the workflow file.")
+          PY
