@@ -8,6 +8,8 @@ I'm a first-time developer. With AI, I built Discovery (v1.0–v1.1.8) to make t
 • 3,060/3,060 attack-labeled cases blocked (0 executed)
 • 255/255 valid controls executed (0 wrongly denied)
 
+These results were produced by the founder and **have not yet been independently verified**.
+
 
 ## Ran it? Submit your signed results
 
@@ -27,6 +29,8 @@ Results below are self-reported until the attached receipts are verified.
 | --- | --- | --- | --- | --- | --- |
 
 _No community runs listed yet._
+
+![The Discovery checks an action, and SSM observes the result](docs/the-discovery-diagram.png)
 
 ## About this kit
 
@@ -125,3 +129,13 @@ What the included suites prove and don't prove is listed honestly in `01_Finding
 
 Sentinel Gate and SSM implementation code are proprietary and not in this repository.
 Patent pending. Copyright 2026 Sentinel Risk Intelligence LLC. All rights reserved.
+
+## Links
+
+- Website: [Sentinel Risk Intelligence](https://www.sentinelriskintelligence.com)
+- Main public package, with an offline sample check: [sri-integrity-verifier](https://github.com/2fastthompson/sri-integrity-verifier)
+- Wrapper for Python and MCP-style tool calls: [sri-toolguard](https://github.com/2fastthompson/sri-toolguard)
+
+![Animated illustration of the separate sri-integrity-verifier project](docs/sri-integrity-demo.gif)
+
+*The animation above shows [sri-integrity-verifier](https://github.com/2fastthompson/sri-integrity-verifier), a separate project.*
